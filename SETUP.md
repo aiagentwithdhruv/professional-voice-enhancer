@@ -1,4 +1,4 @@
-# 🎵 Audio Enhancement Setup Guide
+image.png# 🎵 Audio Enhancement Setup Guide
 
 ## Quick Setup
 
